@@ -137,3 +137,6 @@ if __name__ == "__main__":
 	main()
 
 # Refactor 1: Improved script structure for readability
+
+def print_separator():
+    print('-' * 40)
