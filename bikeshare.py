@@ -140,3 +140,5 @@ if __name__ == "__main__":
 
 def print_separator():
     print('-' * 40)
+
+# Refactor 3: Cleaned up formatting and spacing
