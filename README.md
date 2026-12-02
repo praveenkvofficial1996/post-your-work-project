@@ -14,3 +14,7 @@ This project uses Python to explore data related to bike share systems for major
 ### Credits
 - Udacity Programming for Data Science with Python Nanodegree
 - GitHub Markdown Guide
+
+### Software Requirements
+- Python 3
+- Pandas and NumPy libraries
